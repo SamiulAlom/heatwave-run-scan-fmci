@@ -1,0 +1,5 @@
+stage,count,excluded_at_step,missing_training_days_retained
+US_HCN_candidates,1218,0,1980208
+after_a_at_least_27_usable_base_years,522,696,255276
+after_a_b_at_least_45_usable_training_years,441,81,130678
+after_a_b_c_no_training_year_above_60_missing_days,265,176,32937

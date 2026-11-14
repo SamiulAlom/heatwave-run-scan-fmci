@@ -1,0 +1,7 @@
+{
+  "stage": "07b_sensitivity",
+  "SHARD_INDEX": 17,
+  "SHARD_COUNT": 24,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

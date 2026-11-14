@@ -1,0 +1,8 @@
+prior_outputs/
+checkpoints/
+.packages/
+__pycache__/
+*.parquet
+data/raw/
+figures/
+tables/

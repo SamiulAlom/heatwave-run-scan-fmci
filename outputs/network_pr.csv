@@ -1,0 +1,4 @@
+target,method,scheduled_stations,estimate_stations,interval_stations,median,q25,q75,iqr,share_excluding_one,stations_without_eligible_interval,denominator,descriptive
+PR:g_A,log_wald,265,265,265,1.3024304561309368,0.9339263811593023,1.7469971087677019,0.8130707276083996,0.690566037735849,0,stations_with_eligible_interval,True
+PR:g_A,probability_wald,265,265,265,1.3024304561309368,0.9339263811593023,1.7469971087677019,0.8130707276083996,0.6867924528301886,0,stations_with_eligible_interval,True
+PR:g_A,profile,265,265,265,1.3024304561309368,0.9339263811593023,1.7469971087677019,0.8130707276083996,0.7018867924528301,0,stations_with_eligible_interval,True

@@ -1,0 +1,7 @@
+{
+  "stage": "04b_s5_retest",
+  "SHARD_INDEX": 0,
+  "SHARD_COUNT": 1,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

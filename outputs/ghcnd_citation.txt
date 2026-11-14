@@ -1,0 +1,28 @@
+Citation instructions extracted from the frozen NOAA readme:
+
+Note that the GHCN-Daily dataset itself now has a DOI (Digital Object Identifier)
+so it may be relevant to cite both the methods/overview journal article as well 
+as the specific version of the dataset used.
+
+The journal article describing GHCN-Daily is:
+Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
+of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric 
+and Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1.
+
+To acknowledge the specific version of the dataset used, please cite:
+Menne, M.J., I. Durre, B. Korzeniewski, S. McNeill, K. Thomas, X. Yin, S. Anthony, R. Ray, 
+R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - 
+Daily (GHCN-Daily), Version 3. [indicate subset used following decimal, 
+e.g. Version 3.12]. 
+NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].
+
+Canonical dataset creator names from the frozen DataCite record:
+Menne, Matthew J.; Durre, Imke; Korzeniewski, Bryant; McNeill, Shelley; Thomas, Kristy; Yin, Xungang; Anthony, Steven; Ray, Ron; Vose, Russell S.; Gleason, Byron E.; Houston, Tamara G.
+Use the DataCite names when preparing the dataset bibliography entry; the quoted readme above is preserved as source evidence.
+Readme dataset version: 3.35
+Downloaded subset: US HCN stations, TMAX; 1218 candidates.
+Access interval UTC: 2026-11-11T15:48:33.799812+00:00 through 2026-11-11T15:55:53.866053+00:00
+Upstream start version: The current version of GHCN Daily is 3.35-upd-2026110817 (i.e, an update that started at 2026110817 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),
+created by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026103023.
+Upstream end version: The current version of GHCN Daily is 3.35-upd-2026110817 (i.e, an update that started at 2026110817 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),
+created by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026103023.

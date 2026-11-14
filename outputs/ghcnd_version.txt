@@ -1,0 +1,8 @@
+start_version: The current version of GHCN Daily is 3.35-upd-2026110817 (i.e, an update that started at 2026110817 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),
+created by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026103023.
+start_recorded_utc: 2026-11-11T15:48:33.799812+00:00
+end_version: The current version of GHCN Daily is 3.35-upd-2026110817 (i.e, an update that started at 2026110817 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),
+created by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026103023.
+end_recorded_utc: 2026-11-11T15:55:53.866053+00:00
+versions_differ: false
+The download is not an atomic release. Frozen files are never refreshed.

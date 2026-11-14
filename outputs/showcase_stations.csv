@@ -1,0 +1,6 @@
+city,city_latitude,city_longitude,station,latitude,longitude,name,usable_base_years,usable_training_years,missing_training_days,max_missing_training_year,rule_a,rule_b,rule_c,eligible,test_years_usable,test_years_complete_W_window,test_years_complete_R_S_window,longest_observed_hot_run_training,distance_km
+New York,40.78,-73.97,USW00094728,40.7789,-73.9692,NY CITY CNTRL PARK,30,54,2,2,True,True,True,True,21.0,21.0,21.0,9.0,0.1396361253876043
+Chicago,41.88,-87.63,USC00127482,41.0664,-86.2097,ROCHESTER,28,52,121,36,True,True,True,True,19.0,12.0,19.0,10.0,148.94907898639954
+Atlanta,33.75,-84.39,USC00093621,34.3006,-83.86,GAINESVILLE,27,51,136,40,True,True,True,True,15.0,11.0,13.0,21.0,78.3199360369713
+Phoenix,33.45,-112.07,USC00021614,34.3494,-111.6981,CHILDS,28,51,131,30,True,True,True,True,0.0,0.0,0.0,17.0,105.73480659981689
+Seattle,47.61,-122.33,USC00455224,47.1356,-122.2561,MCMILLIN RSVR,29,52,100,32,True,True,True,True,5.0,1.0,3.0,8.0,53.04366550838345

@@ -1,0 +1,16 @@
+model,statistic,n_forecasts,n_zero_mass_upper,n_zero_mass_lower
+R1,R,3139,0,0
+R1,S,3139,0,0
+R1,W,2474,1,0
+R2,R,3139,0,0
+R2,S,3139,0,0
+R2,W,2474,0,0
+R3,R,3146,74,0
+R3,S,3146,1,0
+R3,W,2479,133,0
+frozen_trend,R,3139,0,0
+frozen_trend,S,3139,0,0
+frozen_trend,W,2474,0,0
+model,R,3139,0,0
+model,S,3139,0,0
+model,W,2474,1,0

@@ -1,0 +1,5 @@
+check,statistic,m,n,bound_states,reachable_peak,graph_seconds,seconds,limit_seconds,passed,scope
+station_year_pmf_gradient,W,3,365,3971,3938,3.5893888950000132,0.5050393440000107,1.0,True,cached graph+CSR; periodic law+D0+calendar included
+station_year_pmf_gradient,R,3,153,24332,6606,1.6490563059999772,0.1958688089999896,3.0,True,cached graph+CSR; periodic law+D0+calendar included
+station_year_pmf_gradient,S,3,153,512,320,0.23049258499997904,0.1060545500000103,1.0,True,cached graph+CSR; periodic law+D0+calendar included
+w15_full_window_forward_feasibility,S_w15,3,153,262144,,,0.5272777240000437,,True,compact rolling buffer; pmf only; initialization included

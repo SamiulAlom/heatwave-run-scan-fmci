@@ -1,0 +1,7 @@
+{
+  "stage": "05d_mc_truth",
+  "SHARD_INDEX": 0,
+  "SHARD_COUNT": 4,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

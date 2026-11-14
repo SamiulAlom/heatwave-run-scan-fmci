@@ -1,0 +1,7 @@
+{
+  "stage": "07_application",
+  "SHARD_INDEX": 2,
+  "SHARD_COUNT": 6,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

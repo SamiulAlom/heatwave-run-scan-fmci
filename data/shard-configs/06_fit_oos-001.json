@@ -1,0 +1,7 @@
+{
+  "stage": "06_fit_oos",
+  "SHARD_INDEX": 1,
+  "SHARD_COUNT": 3,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

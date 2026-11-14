@@ -1,0 +1,196 @@
+stage,unit,target,status,message,traceback
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 12}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 5.274697345083008e-10, 'lr': 3.84145886422084}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 1.8698579048319818e-11, 'lr': 3.841458864228116}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 4.2096229098891803e-10, 'lr': 3.841458864235392}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 5.274697345083008e-10, 'lr': 3.84145886422084}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 1.8698579048319818e-11, 'lr': 3.841458864228116}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1723955140041653e-11, 'kkt': 4.2096229098891803e-10, 'lr': 3.841458864235392}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 13}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 9.740301417489762e-10, 'lr': 3.8404137835041183}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 7.253178621793392e-12, 'lr': 3.840413783564145}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 1.840909941596078e-11, 'lr': 3.840413783587792}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 9.740301417489762e-10, 'lr': 3.8404137835041183}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 7.253178621793392e-12, 'lr': 3.840413783564145}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.346922656215611e-11, 'kkt': 1.840909941596078e-11, 'lr': 3.840413783587792}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 22}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 4.375522166810697e-11, 'kkt': 6.41730660062574e-10, 'lr': 3.4606185014035873}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.6916246181608585e-11, 'kkt': 1.6184810249218342e-10, 'lr': 3.460618501425415}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.6916246181608585e-11, 'kkt': 7.348183834937542e-10, 'lr': 3.460618501425415}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 4.375522166810697e-11, 'kkt': 6.41730660062574e-10, 'lr': 3.4606185014035873}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.6916246181608585e-11, 'kkt': 1.6184810249218342e-10, 'lr': 3.460618501425415}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.6916246181608585e-11, 'kkt': 7.348183834937542e-10, 'lr': 3.460618501425415}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 2}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 7.688056280544373e-10, 'lr': 3.8414588832310983}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 6.1172339296912095e-12, 'lr': 3.8414588832438312}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 6.471329488157959e-11, 'lr': 3.8414588832420122}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 7.688056280544373e-10, 'lr': 3.8414588832310983}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 6.1172339296912095e-12, 'lr': 3.8414588832438312}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.4649614854533866e-11, 'kkt': 6.471329488157959e-11, 'lr': 3.8414588832420122}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 34}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 4.818633869336321e-11, 'lr': 3.8403601068985154}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 1.5968015753484288e-10, 'lr': 3.8403601069021533}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 1.1285581985956114e-10, 'lr': 3.8403601069003344}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 4.818633869336321e-11, 'lr': 3.8403601068985154}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 1.5968015753484288e-10, 'lr': 3.8403601069021533}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2954970429746027e-11, 'kkt': 1.1285581985956114e-10, 'lr': 3.8403601069003344}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 37}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 1.800977144829293e-10, 'lr': 3.4580884320657788}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 9.36843880396411e-11, 'lr': 3.4580884320675978}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 2.7509279135413884e-12, 'lr': 3.4580884320657788}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 1.800977144829293e-10, 'lr': 3.4580884320657788}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 9.36843880396411e-11, 'lr': 3.4580884320675978}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2779111102645402e-11, 'kkt': 2.7509279135413884e-12, 'lr': 3.4580884320657788}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 38}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 4.520585649688899e-11, 'lr': 3.8402622365356365}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 1.197646502527247e-09, 'lr': 3.8402622365465504}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 3.280012363814946e-10, 'lr': 3.8402622365392745}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 4.520585649688899e-11, 'lr': 3.8402622365356365}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 1.197646502527247e-09, 'lr': 3.8402622365465504}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.1601386518123036e-11, 'kkt': 3.280012363814946e-10, 'lr': 3.8402622365392745}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 45}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.021227546971204e-11, 'kkt': 9.861564828171905e-10, 'lr': 3.4498222081456333}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.021227546971204e-11, 'kkt': 1.3006536107286237e-09, 'lr': 3.4498222081583663}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.021227546971204e-11, 'kkt': 9.861564828171905e-10, 'lr': 3.4498222081456333}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.021227546971204e-11, 'kkt': 1.3006536107286237e-09, 'lr': 3.4498222081583663}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 56}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 1.045628566347878e-09, 'lr': 3.446766456861951}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 1.1235522187292612e-09, 'lr': 3.446766456854675}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 3.5411724212994437e-12, 'lr': 3.4467664568383043}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 1.045628566347878e-09, 'lr': 3.446766456861951}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 1.1235522187292612e-09, 'lr': 3.446766456854675}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.2995826637052232e-11, 'kkt': 3.5411724212994437e-12, 'lr': 3.4467664568383043}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 59}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 1.3304021153771212e-11, 'lr': 3.840356796525157}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 6.583019579305168e-12, 'lr': 3.8403567965360708}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 1.413770496867598e-10, 'lr': 3.8403567965378897}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 1.3304021153771212e-11, 'lr': 3.840356796525157}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 6.583019579305168e-12, 'lr': 3.8403567965360708}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 1.7470469515501463e-11, 'kkt': 1.413770496867598e-10, 'lr': 3.8403567965378897}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 70}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.0328627670096466e-11, 'kkt': 1.5048355059254142e-10, 'lr': 3.4538701889905497}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.0328627670096466e-11, 'kkt': 1.7891344599518258e-11, 'lr': 3.4538701889832737}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.0328627670096466e-11, 'kkt': 1.5048355059254142e-10, 'lr': 3.4538701889905497}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 2.0328627670096466e-11, 'kkt': 1.7891344599518258e-11, 'lr': 3.4538701889832737}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S3b"", ""N"": 50, ""replicate"": 73}",1.0:g_A,profile_failed,"profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 6.043458340322294e-10, 'lr': 3.4665308041603566}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 8.351686813486556e-10, 'lr': 3.4665308041767275}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 9.467316929924858e-11, 'lr': 3.4665308040475793}]","Traceback (most recent call last):
+  File ""/content/job/j4lib.py"", line 1149, in profile_interval_checked
+    answer = core(
+        y, Z, fit, target, level=level, scale=scale,
+        constraint_tol=constraint_tol, kkt_tol=kkt_tol,
+        maxiter=maxiter)
+  File ""<stage9-profile>"", line 244, in _profile_core
+  File ""<stage9-profile>"", line 228, in constrained
+ArithmeticError: profile_constrained_fit_failed: [{'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 6.043458340322294e-10, 'lr': 3.4665308041603566}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 8.351686813486556e-10, 'lr': 3.4665308041767275}, {'success': False, 'message': 'Iteration limit reached', 'constraint_error': 3.504929679820634e-11, 'kkt': 9.467316929924858e-11, 'lr': 3.4665308040475793}]
+"
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 0}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 10}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 11}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 12}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 13}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 14}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 15}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 16}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 17}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 18}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 19}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 1}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 20}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 21}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 22}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 23}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 24}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 25}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 26}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 27}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 28}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 29}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 2}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 30}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 31}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 32}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 33}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 34}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 35}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 36}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 37}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 38}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 39}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 3}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 40}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 41}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 42}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 43}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 44}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 45}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 46}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 47}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 48}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 49}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 4}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 50}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 51}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 52}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 53}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 54}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 55}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 56}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 57}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 58}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 59}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 5}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 60}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 61}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 62}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 63}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 64}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 65}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 66}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 67}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 68}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 69}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 6}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 70}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 71}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 72}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 73}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 74}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 7}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 8}",1.0:g_A,boundary_undefined,,
+05b_mc_intervals,"{""station"": null, ""scenario"": ""S5"", ""N"": 50, ""replicate"": 9}",1.0:g_A,boundary_undefined,,

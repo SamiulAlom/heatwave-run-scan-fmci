@@ -1,0 +1,7 @@
+{
+  "stage": "05a_mc_main",
+  "SHARD_INDEX": 1,
+  "SHARD_COUNT": 8,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}

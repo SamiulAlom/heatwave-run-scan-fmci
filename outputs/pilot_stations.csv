@@ -1,0 +1,4 @@
+station,reason,latitude,longitude,name,usable_base_years,usable_training_years,missing_training_days,max_missing_training_year,rule_a,rule_b,rule_c,eligible,test_years_usable,test_years_complete_W_window,test_years_complete_R_S_window,longest_observed_hot_run_training
+USC00021614,showcase,34.3494,-111.6981,CHILDS,28,51,131,30,True,True,True,True,0.0,0.0,0.0,17.0
+USC00390128,most_missing_days_1951_2004,43.6514,-97.7981,ALEXANDRIA,30,45,399,57,True,True,True,True,12.0,5.0,8.0,9.0
+USC00428771,longest_observed_May_Sep_hot_run_1951_2004,40.5353,-112.3217,TOOELE,30,51,196,54,True,True,True,True,20.0,15.0,17.0,32.0

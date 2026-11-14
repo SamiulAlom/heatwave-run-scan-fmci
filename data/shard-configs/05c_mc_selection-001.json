@@ -1,0 +1,7 @@
+{
+  "stage": "05c_mc_selection",
+  "SHARD_INDEX": 1,
+  "SHARD_COUNT": 3,
+  "profile_reps": 75,
+  "budget_seconds": 10200
+}
