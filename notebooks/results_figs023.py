@@ -832,6 +832,11 @@ def main():
         display_mc[col] = display_mc[col].astype(object)
         display_mc.loc[d5, col] = "not evaluable"
     display_mc.loc[d5, "status"] = "not evaluable"
+    # Coverage needs more than one evaluated interval (S5, g_A at u = 1).
+    few = mc.interval_evaluated.le(1)
+    for col in ["coverage", "coverage_mcse"]:
+        display_mc[col] = display_mc[col].astype(object)
+        display_mc.loc[few, col] = "not evaluable"
     main_mc = display_mc[
         display_mc.scenario.isin(SCENARIOS)
         & display_mc.target.isin(PRIMARY)
@@ -877,6 +882,9 @@ def main():
     # F2: retain source values; mark out-of-range point estimates at the edge.
     # Error bars remain observed coverage +/-2 source MCSE.
     f2 = mc[mc.scenario.isin(SCENARIOS) & mc.target.isin(PRIMARY)].copy()
+    # Not evaluable: at most one interval evaluated; coverage is not plotted.
+    f2["not_evaluable"] = f2.interval_evaluated.le(1)
+    f2.loc[f2.not_evaluable, ["coverage", "coverage_mcse"]] = float("nan")
     f2["nominal"] = .95
     f2["success_lower"] = .95 - 2 * (.95 * .05 / f2.scheduled).pow(.5)
     f2["success_upper"] = .95 + 2 * (.95 * .05 / f2.scheduled).pow(.5)
@@ -912,8 +920,8 @@ def main():
             sub = f2[(f2.scenario == scenario) & (f2.target == target)]
             for k, methods in enumerate(method_groups):
                 g = sub[sub.method.isin(methods)].sort_values("N")
-                if g.empty:
-                    continue
+                if g.empty or g.coverage.isna().all():
+                    continue  # nothing evaluable: no band either
                 ax.fill_between(
                     g.N.to_numpy(), g.success_lower.to_numpy(),
                     g.success_upper.to_numpy(), color=colors[k], alpha=.06
@@ -961,13 +969,15 @@ def main():
         "coverage_lower_2mcse", "coverage_upper_2mcse",
         "display_ymin", "display_ymax", "coverage_display",
         "coverage_clipped", "clip_direction", "errorbar_clipped",
+        "interval_evaluated", "not_evaluable",
     ]], ["mc_summary.csv"],
         "Primary targets/all main scenarios/all methods; bands use scheduled "
         "replicates; error bars use exported coverage MCSE. "
         "Single-N methods are points, without interpolated ribbons. "
         "Axis range .70-1.00; downward/upward edge triangles mark point "
-        "estimates outside the range. CSV retains every source value and "
-        "identifies clipped points and error bars.")
+        "estimates outside the range. CSV identifies clipped points and "
+        "error bars; coverage and MCSE are blank where not_evaluable is "
+        "True (interval_evaluated <= 1); source values are in mc_summary.csv.")
 
     # F3: one figure-level legend, reserved above all panels.
     fig, axes = plt.subplots(2, 3, figsize=(174/25.4, 110/25.4),
@@ -1310,7 +1320,7 @@ def main():
         "edge triangles identify clipped estimates. CSV columns retain "
         "original values and identify clipping.",
         "- N4: pass/fail uses eligible coverage counts rather than scheduled "
-        "counts. Existing F2 bands are retained; N4 is the explicit table "
+        "counts. F2 bands use scheduled replicates; N4 is the explicit table "
         "for the requested evaluated-count criterion.",
         "- F3: pointwise/simultaneous PIT bands and test wording are copied "
         "from the summary output; sets use actual mean predictive probability. "
